@@ -1,3 +1,4 @@
+HEAD
 # 🚀 TechZone Retail Analytics – Cloud Data Project
 
 ## 📌 Overview
@@ -65,3 +66,7 @@ techzone-retail-analytics/
 
 ## 📎 Documentation
 Detailed technical documentation available in the `/docs` folder. 
+
+# techzone-retail-analytics
+Cloud Data Pipeline using MySQL, Cloud SQL and Looker Studio
+ c141450187db7f013102a83f82e578d79a65d0c3
